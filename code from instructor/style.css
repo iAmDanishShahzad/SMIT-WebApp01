@@ -1,0 +1,201 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items : center;
+}
+
+.nav-first-child{
+    display : flex;
+}
+
+.nav-first-child ul{
+    display : flex;
+    align-items : center;
+}
+
+.nav-second-child button{
+    background-color: #ff6f61;
+    border : none;
+    padding : 10px 20px;
+    border-radius : 20px;
+    color : white;
+    margin : 0 10px;
+    font-weight : bold;
+    width : 100px
+}
+
+.nav-second-child button:hover{
+    cursor : pointer;
+    background-color : #ff4d4d;
+}
+
+.nav-first-child ul li{
+    text-decoration : none;
+    color : black;
+}
+
+.nav-first-child ul li{
+    list-style : none;
+    padding : 0 15px
+}
+
+.banner img{
+    width : 100%;
+    height : 80vh
+}
+
+.product{
+    width : 18%;
+}
+.product img{
+    width : 100%;
+    height : 350px;
+    border-radius: 25px;
+}
+
+.products{
+    display : flex;
+    gap : 20px;
+    flex-wrap : wrap;
+    margin : 20px 30px
+}
+
+.product h2{
+    font-size : 28px;
+    font-weight : 400;
+}
+
+.product p{
+    font-size : 18px;
+    font-weight : 200
+}
+
+.product button{
+    background-color: #ff6f61;
+    border : none;
+    padding : 10px 20px;
+    border-radius : 20px;
+    color : white;
+    margin : 0 10px;
+    font-weight : bold;
+    width : 100px
+}
+
+.product-heading{
+    text-align : center;
+    margin : 40px 0   
+}
+
+.footer{
+    margin-top : 30px;
+    background-color: #ff4d4d;
+    display : flex;
+    justify-content : space-around;
+    align-items : center;
+    padding : 20px
+}
+
+.footer a{
+    color : white;
+    text-decoration: none;
+}
+
+.footer ul li{
+    list-style : none;
+    padding : 6px 2px;
+    text-decoration : none;
+
+}
+
+nav a{
+    color : black;
+    text-decoration : none
+}
+
+.about{
+    display : flex
+}
+
+.about-right-child{
+    width : 50%;
+    margin-top : 30px
+}
+
+.about-right-child button{
+    background-color: #ff6f61;
+    border : none;
+    padding : 10px 20px;
+    border-radius : 20px;
+    color : white;
+    margin : 0 10px;
+    font-weight : bold;
+    width : 170px;
+    cursor : pointer
+}
+
+.about-right-child h1{
+    font-size : 50px;
+    font-weight : 400;
+    margin-bottom : 20px
+}
+
+.about-right-child p{
+    font-size : 20px;
+    font-weight : 200;
+    margin-bottom : 20px
+}
+
+.about-left-child{
+    display : flex;
+    justify-content: center;
+    width : 50%
+}
+
+.about-left-child img{
+    width : 400px;
+    height : 400px;
+    border-radius : 50%
+}
+
+.about-heading{
+    text-align: center;
+    margin : 40px 0
+}
+
+.registration-form{
+    width : 25%;
+    display : flex;
+    justify-content : center;
+    margin : 20px auto
+}
+
+.registration-form input{
+    margin : 10px 0;
+    padding : 5px 8px;
+    width : 250px
+}
+
+.registration-form textarea{
+    margin : 10px 0;
+    padding : 5px 8px;
+    width : 250px
+}
+
+.registration-form button{
+    background-color: #ff6f61;
+    border : none;
+    padding : 10px 20px;
+    border-radius : 20px;
+    color : white;
+    font-weight : bold;
+    width : 120px;
+    cursor : pointer
+}
+
+.contact-heading{
+    text-align : center
+}
